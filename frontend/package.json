@@ -11,25 +11,25 @@
     "analyze": "cross-env ANALYZE=true next build"
   },
   "dependencies": {
-    "@ant-design/icons": "^5.2.6",
-    "antd": "^5.12.8",
+    "@ant-design/icons": "^5.6.1",
+    "antd": "^5.29.3",
     "classnames": "^2.5.1",
     "framer-motion": "^10.18.0",
     "lucide-react": "^0.517.0",
     "next": "^15.5.15",
     "rc-motion": "^2.9.5",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "recharts": "^2.15.3"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.4"
   },
   "devDependencies": {
     "@flydotio/dockerfile": "^0.7.10",
-    "autoprefixer": "^10.4.21",
+    "autoprefixer": "^10.4.27",
     "cross-env": "^7.0.3",
-    "eslint": "^8.56.0",
-    "eslint-config-next": "^15.0.0",
-    "postcss": "^8.5.4",
-    "tailwindcss": "^3.4.17"
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.5.15",
+    "postcss": "^8.5.9",
+    "tailwindcss": "^3.4.19"
   },
   "keywords": [
     "nextjs",
