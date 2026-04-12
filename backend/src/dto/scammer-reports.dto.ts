@@ -4,7 +4,6 @@ import {
   IsNotEmpty,
   IsEnum,
   IsOptional,
-  IsArray,
   Length,
   IsNumber,
   Min,

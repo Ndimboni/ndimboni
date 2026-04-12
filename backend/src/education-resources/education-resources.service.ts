@@ -5,10 +5,7 @@ import {
   EducationResource,
   ResourceStatus,
 } from '../entities/education-resource.entity';
-import {
-  CreateEducationResourceDto,
-  UpdateEducationResourceDto,
-} from '../dto/education-resource.dto';
+import { UpdateEducationResourceDto } from '../dto/education-resource.dto';
 
 @Injectable()
 export class EducationResourcesService {

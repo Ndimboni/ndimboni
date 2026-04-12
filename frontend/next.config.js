@@ -3,9 +3,7 @@ const nextConfig = {
   output: 'export',
   // distDir: 'dist',
   reactStrictMode: true,
-  experimental: {
-    esmExternals: 'loose',
-  },
+  outputFileTracingRoot: require('path').join(__dirname, '../../'),
   images:{
     unoptimized:true
   },

@@ -20,10 +20,7 @@ import {
   ApiBody,
 } from '@nestjs/swagger';
 import { EducationResourcesService } from './education-resources.service';
-import {
-  CreateEducationResourceDto,
-  UpdateEducationResourceDto,
-} from '../dto/education-resource.dto';
+import { UpdateEducationResourceDto } from '../dto/education-resource.dto';
 import { PolicyGuard } from '../common/guards/policy.guard';
 import { RequirePolicy } from '../common/decorators/policy.decorator';
 import { Action, Resource } from '../common/interfaces/policy.interface';

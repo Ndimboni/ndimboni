@@ -71,7 +71,7 @@ export class UrlScanningService {
   private async scanWithVirusTotal(url: string): Promise<UrlScanResult> {
     try {
       // First, submit the URL for analysis
-      const submitResponse = await firstValueFrom(
+      await firstValueFrom(
         this.httpService.post(
           'https://www.virustotal.com/vtapi/v2/url/scan',
           `apikey=${this.virusTotalApiKey}&url=${encodeURIComponent(url)}`,
@@ -197,7 +197,7 @@ export class UrlScanningService {
       if (scamDomains.includes(domain)) {
         threats.push('known_scam_domain');
       }
-    } catch (error) {
+    } catch (_error) {
       threats.push('invalid_url');
     }
 
